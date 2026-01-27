@@ -39,4 +39,10 @@ spring:
         enabled: ${REDIS_SSL}
 
 
+  security:
+    user:
+      name: ${SECURITY_NAME}
+      password: ${SECURITY_PASSWORD}
+
+
 
